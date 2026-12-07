@@ -1,0 +1,16 @@
+{
+  "name": "gst-invoice-india",
+  "version": "0.1.0",
+  "description": "Indian GST invoice maths with zero dependencies: CGST/SGST/IGST split, GSTIN check digit, financial year numbering, amount in words (lakh/crore), UPI pay links and QR codes as SVG.",
+  "type": "module",
+  "exports": "./index.mjs",
+  "files": ["index.mjs", "qr.mjs"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test test.mjs" },
+  "keywords": ["gst", "india", "invoice", "gstin", "cgst", "sgst", "igst", "upi", "qr", "amount-in-words", "lakh", "crore"],
+  "author": "Nikhil Varghese",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/nikhilvarghese-hash/gst-invoice-india.git" },
+  "bugs": "https://github.com/nikhilvarghese-hash/gst-invoice-india/issues",
+  "homepage": "https://github.com/nikhilvarghese-hash/gst-invoice-india#readme"
+}
