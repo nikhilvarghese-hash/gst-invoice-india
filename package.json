@@ -1,16 +1,52 @@
 {
   "name": "gst-invoice-india",
-  "version": "0.1.0",
-  "description": "Indian GST invoice maths with zero dependencies: CGST/SGST/IGST split, GSTIN check digit, financial year numbering, amount in words (lakh/crore), UPI pay links and QR codes as SVG.",
+  "version": "0.2.0",
+  "description": "Indian GST invoice maths with zero dependencies: CGST/SGST/IGST split, GSTIN check digit, financial year numbering, amount in words (lakh/crore), UPI pay links and QR codes as SVG, and GST e-invoice (IRP schema 1.1) JSON. TypeScript types included.",
   "type": "module",
-  "exports": "./index.mjs",
-  "files": ["index.mjs", "qr.mjs"],
-  "engines": { "node": ">=18" },
-  "scripts": { "test": "node --test test.mjs" },
-  "keywords": ["gst", "india", "invoice", "gstin", "cgst", "sgst", "igst", "upi", "qr", "amount-in-words", "lakh", "crore"],
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.mjs"
+    }
+  },
+  "files": [
+    "index.mjs",
+    "qr.mjs",
+    "einvoice.mjs",
+    "index.d.ts"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test.mjs"
+  },
+  "keywords": [
+    "gst",
+    "india",
+    "invoice",
+    "gstin",
+    "cgst",
+    "sgst",
+    "igst",
+    "upi",
+    "qr",
+    "amount-in-words",
+    "lakh",
+    "crore",
+    "e-invoice",
+    "einvoice",
+    "irn",
+    "irp",
+    "typescript"
+  ],
   "author": "Nikhil Varghese",
   "license": "MIT",
-  "repository": { "type": "git", "url": "git+https://github.com/nikhilvarghese-hash/gst-invoice-india.git" },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nikhilvarghese-hash/gst-invoice-india.git"
+  },
   "bugs": "https://github.com/nikhilvarghese-hash/gst-invoice-india/issues",
-  "homepage": "https://github.com/nikhilvarghese-hash/gst-invoice-india#readme"
+  "homepage": "https://github.com/nikhilvarghese-hash/gst-invoice-india#readme",
+  "types": "./index.d.ts"
 }

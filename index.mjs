@@ -1,5 +1,6 @@
 // Indian GST invoice maths. Every amount is an integer in the smallest unit (paise), so totals never drift by a paisa.
 export { qrMatrix, qrSvg } from './qr.mjs';
+export { eInvoice } from './einvoice.mjs';
 
 const split = (taxable, tax, rate, supplierState, clientState) => {
   // Same state: half CGST, half SGST (the odd paisa goes to SGST). Other state or outside India (clientState null): IGST.
